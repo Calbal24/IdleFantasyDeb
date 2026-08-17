@@ -257,7 +257,7 @@
     "rare_drops": [
       {
         "item": "balrog_whip",
-        "chance": 0.003,
+        "chance": 0.99,
         "comment": "1/333"
       },
       {
